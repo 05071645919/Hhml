@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  background: #000;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  font-family: sans-serif;
+}
+
+#game-container {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+/* T şekilli bulmaca tahtası */
+#board {
+  position: absolute;
+  top: 10vh;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  grid-auto-rows: 60px;
+  gap: 6px;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  background: #222;
+  border-radius: 10px;
+  border: 2px solid #555;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+.filled {
+  background: #3a3;
+  border-color: #7f7;
+}
+
+/* Çark alanı */
+#wheel-container {
+  position: absolute;
+  bottom: 5vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 250px;
+  height: 250px;
+}
+
+#wheel {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 20px #2ea8ff);
+}
+
+#letters {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.letter {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Ortadaki karıştır butonu */
+#shuffle-btn {
+  position: absolute;
+  width: 55px;
+  height: 55px;
+  bottom: 95px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+  color: white;
+}
+
+/* Çizgi efekti */
+.line {
+  position: absolute;
+  height: 4px;
+  background: #38f;
+  border-radius: 2px;
+  transform-origin: top left;
+}
